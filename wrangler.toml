@@ -1,0 +1,5 @@
+name = "seek2addy"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# 本项目不配置任何 secret / var：seek.li API Key 由 Bitwarden 携带，原样透传（docs/adr/0001）。

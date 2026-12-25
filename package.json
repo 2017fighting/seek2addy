@@ -1,0 +1,22 @@
+{
+  "name": "seek2addy",
+  "version": "1.0.0",
+  "description": "把 seek.li（NodeSeek 邮箱）翻译成 Addy.io 兼容 API，让 Bitwarden 直接生成 seek.li 邮箱。Cloudflare Workers，零 secret。",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7",
+    "wrangler": "^4.177.0"
+  }
+}
